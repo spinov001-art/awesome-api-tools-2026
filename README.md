@@ -155,6 +155,8 @@
 
 ## Related Awesome Lists
 
+- [awesome-ai-tools-2026](https://github.com/spinov001-art/awesome-ai-tools-2026) — 150+ AI tools, LLMs, agents
+- [awesome-mcp-tools-2026](https://github.com/spinov001-art/awesome-mcp-tools-2026) — 130+ MCP servers & clients
 - [awesome-web-scraping-2026](https://github.com/spinov001-art/awesome-web-scraping-2026) — 150+ web scraping tools
 - [awesome-devops-tools-2026](https://github.com/spinov001-art/awesome-devops-tools-2026) — 120+ DevOps tools
 - [awesome-cli-tools-2026](https://github.com/spinov001-art/awesome-cli-tools-2026) — 50+ modern CLI tools
