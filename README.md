@@ -173,7 +173,7 @@ PRs welcome! Please ensure your suggestion is actively maintained and genuinely 
 ## Author
 
 **Aleksej Spinov** — AI & Automation Engineer
-- 🌐 [Portfolio](https://spinov001-art.github.io)
+- 🌐 📧 **spinov001@gmail.com** — custom quote in 2 hours
 - 💻 [GitHub](https://github.com/spinov001-art) — 270+ open source repos
 - 📧 spinov001@gmail.com
 
