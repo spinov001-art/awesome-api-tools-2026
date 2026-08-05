@@ -36,6 +36,8 @@
 
 ## API Testing
 
+- [QAPractices API Testing](https://qapractices.com/topics/api-testing/) — Curated hub with API testing checklists, test cases and guides for REST, GraphQL and gRPC.
+- [QAPractices API Testing Checklist](https://qapractices.com/checklists/api-testing-checklist/) — Ready-to-use checklist for functional, security and performance API testing.
 - [Postman](https://postman.com) — Collaborative API platform with collections and runners
 - [Insomnia](https://insomnia.rest) — Open-source API client for REST, GraphQL, gRPC
 - [Hoppscotch](https://hoppscotch.io) — Open-source API development ecosystem
