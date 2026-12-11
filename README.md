@@ -135,6 +135,7 @@
 - [Apify Store](https://apify.com/store) — Web scraping and automation APIs
 - [AWS Marketplace](https://aws.amazon.com/marketplace) — SaaS and API marketplace
 - [Postman API Network](https://postman.com/api-network/) — Public API collections
+- [API.market](https://api.market) - Marketplace for third-party APIs and AI models with one key and an MCP gateway; providers list free and keep 80%
 
 ## Webhook Tools
 
