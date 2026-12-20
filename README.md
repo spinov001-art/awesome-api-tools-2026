@@ -49,6 +49,7 @@
 
 ## API Gateways
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing
 - [Kong](https://konghq.com) — Cloud-native API gateway (Nginx + Lua)
 - [AWS API Gateway](https://aws.amazon.com/api-gateway/) — Fully managed API gateway
 - [Traefik](https://traefik.io) — Cloud-native edge router with auto-discovery
